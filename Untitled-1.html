@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>高卿雅 · 会计学大二 · 猫咪手账爱好者</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Noto Sans', 'PingFang SC', 'Apple Color Emoji', 'Segoe UI Emoji', sans-serif;
+            background: #fff9f0;
+            color: #5e4b3c;
+            line-height: 1.6;
+            padding: 2rem 1.5rem;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 2rem;
+            box-shadow: 0 20px 35px -10px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+        }
+
+        /* 头部 – 猫爪+暖色调 */
+        .hero {
+            background: linear-gradient(135deg, #fde9e0, #ffe8d4);
+            padding: 2.5rem 2rem;
+            text-align: center;
+            border-bottom: 1px solid #ffe0cc;
+        }
+
+        .avatar {
+            width: 130px;
+            height: 130px;
+            background: #ffe0cc;
+            border-radius: 50%;
+            margin: 0 auto 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.05);
+            border: 3px solid #ffffff;
+            transition: 0.2s;
+        }
+        /* 放真实照片请替换为：background-image: url('/static/你的照片.jpg'); background-size: cover; 并去掉font-size */
+        .avatar:hover {
+            transform: scale(1.02);
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 600;
+            color: #c46b4a;
+            letter-spacing: -0.3px;
+        }
+
+        .school {
+            font-size: 1rem;
+            background: rgba(255,245,235,0.9);
+            display: inline-block;
+            padding: 0.2rem 1rem;
+            border-radius: 40px;
+            margin-top: 0.5rem;
+            font-weight: 500;
+            color: #b96f4a;
+        }
+
+        .tagline {
+            max-width: 550px;
+            margin: 0.8rem auto 0;
+            font-size: 0.95rem;
+            background: rgba(255,250,240,0.8);
+            padding: 0.4rem 1rem;
+            border-radius: 40px;
+            display: inline-block;
+        }
+
+        /* 主体内容 */
+        .content {
+            padding: 2rem 2.2rem;
+        }
+
+        section {
+            margin-bottom: 2rem;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            border-left: 5px solid #f4b48c;
+            padding-left: 1rem;
+            margin-bottom: 1rem;
+            color: #a46543;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        /* 小卡片 */
+        .info-card {
+            background: #fef8f0;
+            border-radius: 1.5rem;
+            padding: 1rem 1.5rem;
+            margin-bottom: 1rem;
+            border: 1px solid #ffebdd;
+        }
+
+        .exp-title {
+            font-weight: 600;
+            color: #c67b55;
+            font-size: 1rem;
+        }
+        .exp-date {
+            font-size: 0.7rem;
+            color: #b4947a;
+            margin-bottom: 0.3rem;
+        }
+        .exp-desc {
+            font-size: 0.9rem;
+            color: #6b4f3a;
+        }
+
+        /* 标签们 */
+        .tag-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            margin-top: 0.3rem;
+        }
+        .tag {
+            background: #fceedd;
+            padding: 0.3rem 1rem;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            color: #b16e48;
+        }
+
+        /* 爱好特别区 */
+        .hobby-pill {
+            background: #ffffff;
+            border-radius: 2rem;
+            padding: 0.5rem 1rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.9rem;
+            margin: 0.3rem 0.5rem 0 0;
+            box-shadow: 0 1px 4px rgba(0,0,0,0.02);
+            border: 1px solid #ffe0cc;
+        }
+
+        .contact-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 0.8rem;
+        }
+        .contact {
+            background: #feeedf;
+            padding: 0.4rem 1.3rem;
+            border-radius: 3rem;
+            text-decoration: none;
+            color: #bf7a56;
+            font-size: 0.9rem;
+            transition: 0.2s;
+        }
+        .contact:hover {
+            background: #faddc6;
+            color: #964b28;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1rem;
+            font-size: 0.7rem;
+            background: #fffaf2;
+            color: #cfa582;
+            border-top: 1px solid #ffe0cc;
+        }
+
+        @media (max-width: 650px) {
+            .content { padding: 1.2rem; }
+            h1 { font-size: 1.7rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="hero">
+        <div class="avatar">🐱</div>
+        <h1>高卿雅</h1>
+        <div class="school">📖 扬州大学 · 会计学 大二</div>
+        <div class="tagline">🐾 日常吸猫 · 手账满当当 · 和数字做朋友 🐾</div>
+    </div>
+
+    <div class="content">
+        <!-- 关于我（重点突出猫咪+手账） -->
+        <section>
+            <h2>📔 关于我</h2>
+            <p>嗨～我是高卿雅，一个坚信“生活需要记录”的会计系女孩。一边和报表、凭证打交道，一边在手账本里塞满猫爪贴纸和碎碎念。家里有一只叫“咕噜”的金渐层，是我最好的学习搭子。喜欢把会计课堂上学到的复盘思维用在手账规划里，让每一天都井井有条又有爱～</p>
+            <div class="info-card">
+                <div class="tag-group">
+                    <span class="tag">📍 苏州 · 扬州</span>
+                    <span class="tag">🎂 2005 · 处女座</span>
+                    <span class="tag">📚 初级会计备考中</span>
+                    <span class="tag">🐈 猫奴等级⭐⭐⭐⭐⭐</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 校园经历（会计向，不加编程） -->
+        <section>
+            <h2>📚 校园经历</h2>
+            <div class="info-card">
+                <div class="exp-title">院学生会办公室 · 干事</div>
+                <div class="exp-date">2024.09 – 至今</div>
+                <div class="exp-desc">负责活动物资采购与报销单据整理，协助管理财务台账，学会使用基本的经费报销流程，整理出更清晰的电子账目模板。</div>
+            </div>
+            <div class="info-card">
+                <div class="exp-title">会计学专业 · 课程小组组长</div>
+                <div class="exp-date">《中级财务会计》《成本会计》课程</div>
+                <div class="exp-desc">组织组员完成企业财务报表分析报告，用Excel制作数据对比图表，小组作业获得优秀案例展示。</div>
+            </div>
+            <div class="info-card">
+                <div class="exp-title">校园流浪猫关爱协会 · 宣传组</div>
+                <div class="exp-date">2024.10 – 至今</div>
+                <div class="exp-desc">负责猫咪领养信息的排版与手账风海报设计，参与义卖活动记账与资金公示，用可爱的方式传递善意。</div>
+            </div>
+        </section>
+
+        <!-- 专业技能 & 证书（财务相关） -->
+        <section>
+            <h2>📌 会计技能 & 证书</h2>
+            <div class="tag-group">
+                <span class="tag">初级会计职称 (等分中)</span>
+                <span class="tag">用友财务软件基础</span>
+                <span class="tag">Excel / 金蝶KIS</span>
+                <span class="tag">英语CET-6 </span>
+                <span class="tag">普通话二甲</span>
+            </div>
+            <p style="margin-top: 0.8rem; font-size:0.85rem;">🎯 今年目标：通过初级会计考试 + 学会用Power BI做账目可视化</p>
+        </section>
+
+        <!-- 爱好专区：猫咪+手账+生活 -->
+        <section>
+            <h2>🐱 我与猫咪 & 手账</h2>
+            <div class="tag-group" style="margin-bottom: 0.8rem;">
+                <span class="hobby-pill">📒 手账3年“坑龄”</span>
+                <span class="hobby-pill">🐈 家有金渐层“咕噜”</span>
+                <span class="hobby-pill">🎨 拼贴/胶带/brush lettering</span>
+                <span class="hobby-pill">🍰 探店写手账repo</span>
+                <span class="hobby-pill">📸 猫咪表情包收藏家</span>
+            </div>
+            <div class="info-card">
+                <p>✨ 我的手账体系：一本all-in-one记录课程笔记+每日待办，一本五年日记专门写和猫咪的日常，还有一本拼贴本是快乐源泉！<br>
+                🧾 会计人的职业病：连手账预算都要做月度复盘，超爱用方格页画收支小表格～<br>
+                🐾 在学校宿舍养不了猫，每周去猫咖撸猫+做义工，顺便给猫咖记账帮忙。</p>
+            </div>
+        </section>
+
+        <!-- 一些小事 -->
+        <section>
+            <h2>🌟 最近的小快乐</h2>
+            <div class="tag-group">
+                <span class="tag">📖 在读《台北人》</span>
+                <span class="tag">🎧 听王力宏、孙燕姿、宇多田光</span>
+                <span class="tag">🖌️ 新入了猫咪印章</span>
+                <span class="tag">☕ 尝试自己做手冲咖啡</span>
+                <span class="tag">📷 拍到了年糕的奇怪睡姿</span>
+            </div>
+        </section>
+
+        <!-- 联系 -->
+        <section>
+            <h2>📮 找到我</h2>
+            <div class="contact-links">
+                <a href="aruanrifu@163.com" class="contact">📧 个人邮箱</a>
+                <a href="#" class="contact">📱 小红书 / @丫丫手账本</a>
+                <a href="#" class="contact">📷 晒猫日常号</a>
+                <a href="#" class="contact">📄 我的简历（PDF）</a>
+            </div>
+            <p style="margin-top: 1rem; font-size:0.85rem;">🐈 欢迎来交流手账、晒猫、或者聊会计考证～ 请备注“手账/猫咪”哦</p>
+        </section>
+    </div>
+    <footer>
+        🧾 用会计的严谨对待生活，用猫咪的治愈拥抱日常 © 2026 高卿雅
+    </footer>
+</div>
+</body>
+</html>
+    '''
+
